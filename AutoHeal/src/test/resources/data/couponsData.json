@@ -1,0 +1,8 @@
+{
+  "coupons": {
+    "Apple": "APPLE10",
+    "Banana": "BANANA5",
+    "Orange": "ORANGE15",
+    "Grapes": "GRAPES20"
+  }
+}

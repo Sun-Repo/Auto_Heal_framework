@@ -1,0 +1,43 @@
+# Build artifacts
+target/
+*.class
+*.jar
+*.war
+*.nar
+*.ear
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Maven
+.m2/
+dependency-reduced-pom.xml
+
+# Test Reports
+surefire-reports/
+allure-results/
+allure-report/
+*.log
+
+# Environment
+.env
+.env.local
+*.properties
+!src/test/resources/config.properties
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+package-lock.json
+
+# Gradle
+.gradle/
+build/

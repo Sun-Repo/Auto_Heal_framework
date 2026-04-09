@@ -1,0 +1,13 @@
+{
+  "email": "privileged@example.com",
+  "password": "pass123",
+  "userId": "12345",
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NSIsIm5hbWUiOiJQcml2aWxlZ2VkIFVzZXIiLCJpYXQiOjE1MTYyMzkwMjJ9.signature",
+  "discounts": {
+    "Apple": 0.1,
+    "Banana": 0.05,
+    "Orange": 0.15,
+    "Grapes": 0.2
+  }
+}
+}
